@@ -120,7 +120,7 @@ export const CommandSearch = () => {
   useEffect(() => {
     const searches = getRecentSearchesFromLocalStorage();
     setRecentSearches(searches);
-  }, [open]);
+  }, []);
 
   useEffect(() => {
     const debouncedSearch = debounce(async (text: string) => {
@@ -166,7 +166,7 @@ export const CommandSearch = () => {
 
   useEffect(() => {
     if (open) setOpen(false);
-  }, [pathName]);
+  }, [open]);
 
   const hasMovies = result?.movies && result?.movies?.length > 0;
   const hasTvSeries = result?.tvShows && result.tvShows.length > 0;
