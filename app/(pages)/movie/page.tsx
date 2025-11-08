@@ -1,4 +1,5 @@
 export const dynamic = 'force-dynamic';
+
 import Featured from '@/components/featured/movie';
 import Carousal from '@/components/carousal/movie';
 
