@@ -120,7 +120,7 @@ export const CommandSearch = () => {
   useEffect(() => {
     const searches = getRecentSearchesFromLocalStorage();
     setRecentSearches(searches);
-  }, []);
+  }, [open]);
 
   useEffect(() => {
     const debouncedSearch = debounce(async (text: string) => {
