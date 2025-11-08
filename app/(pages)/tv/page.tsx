@@ -1,3 +1,4 @@
+export const dynamic = 'force-dynamic';
 import Featured from '@/components/featured/tv';
 import Carousal from '@/components/carousal/tv';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
